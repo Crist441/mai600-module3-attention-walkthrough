@@ -1,0 +1,6 @@
+Attention Behavior,Token / Phrase 1,Token / Phrase 2,Why the Relationship Matters
+Pronoun resolution,it (sentence 1),the schedule risk,"The model must connect 'it' to the risk, not the closer noun."
+Entity tracking,they,the vendor,'They' must resolve to the vendor across the sentence.
+Cause and effect,remained unresolved ...,escalated,Links the action to its stated reason via 'because'.
+Contrast,Although ... workaround,it required two testers,'Although' connects the promise with its cost.
+Long-range dependency,this decision,approved a one-month extension,Sentence 6 depends on sentence 5.

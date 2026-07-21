@@ -1,0 +1,5 @@
+Relationship,Strongest layer/head,Attention weight,Interpretation
+it (1st) -> risk,"Layer 4, Head 1",0.154,Possible pronoun resolution
+they -> vendor,"Layer 2, Head 10",0.496,Possible entity tracking
+it (2nd) -> work(around),"Layer 5, Head 0",0.069,Pronoun resolution to a different antecedent
+this -> extension,"Layer 4, Head 0",0.057,Long-range dependency across sentences

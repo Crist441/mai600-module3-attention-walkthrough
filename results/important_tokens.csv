@@ -1,0 +1,10 @@
+Token / Phrase,Why It Matters
+schedule risk,Central entity of the paragraph
+it (1st),Resolves to 'the schedule risk'
+it (2nd),"Same word, different antecedent: 'the workaround'"
+they,Resolves to 'the vendor'
+risk register,PMO domain term
+steering committee,Decision entity tracked across sentences
+workaround,Splits into sub-word pieces (work + ##around)
+this decision,Long-range reference to the approved extension
+Although / but / yet,Contrast markers
